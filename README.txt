@@ -122,44 +122,71 @@ Examples included:
 * Transactions
 
 ---
-
 ## Screenshots
 
-### Database Tables
+### 1. Database Tables
 
-*(Insert screenshot here)*
+![Database Tables](screenshots/01_database_tables.png)
 
-### ER Diagram
+---
 
-*(Insert screenshot here)*
+### 2. ER Diagram
 
-### Sample Data
+![ER Diagram](diagrams/ER_Diagram.png)
 
-*(Insert screenshot here)*
+---
 
-### Views
+### 3. Departments Data
 
-*(Insert screenshot here)*
+![Departments Data](screenshots/02_departments_data.png)
 
-### Indexes
+---
 
-*(Insert screenshot here)*
+### 4. Employees Data
 
-### Functions
+![Employees Data](screenshots/03_employees_data.png)
 
-*(Insert screenshot here)*
+---
 
-### Trigger Execution
+### 5. Projects Data
 
-*(Insert screenshot here)*
+![Projects Data](screenshots/04_projects_data.png)
 
-### Transactions
+---
 
-*(Insert screenshot here)*
+### 6. Views
 
-### Advanced SQL Queries
+![Views](screenshots/05_views.png)
 
-*(Insert screenshot here)*
+---
+
+### 7. Indexes
+
+![Indexes](screenshots/06_indexes.png)
+
+---
+
+### 8. Functions
+
+![Functions](screenshots/07_functions.png)
+
+---
+
+### 9. Trigger Test
+
+![Trigger Test](screenshots/08_trigger_test.png)
+
+---
+
+### 10. Transactions
+
+![Transactions](screenshots/09_transactions.png)
+
+---
+
+### 11. Advanced SQL Queries
+
+![Advanced SQL Queries](screenshots/10_query_results.png)
 
 ---
 
